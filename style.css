@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,h2{
+    text-align: center;
+    margin: 10px auto;
+}
+
+.cred{
+    border-top: solid 1px;
+    padding: 10px 0 0 0;
+}
+
+
+table{
+    background-color: rgba(235, 232, 232, 0.946);
+    border-collapse: separate;
+    border-spacing:10px;
+    margin: 0 auto 50px auto;
+    text-align: left;
+}
+
+#button {
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: all 0.5s ease-in-out;
+}
+
+#button.submit:hover{
+    background-color: rgb(129, 237, 252);
+    transform: scale(1.1);
+
+}
+
+#button.submit:active{
+    background-color: rgb(0, 225, 255);
+}
+
+#button.reset:hover{
+    background-color: rgb(255, 109, 109);
+    transform: scale(1.1);
+}
+
+#button.reset:active{
+    background-color: rgb(255, 0, 0);
+}
+
+.greet{
+    position: relative;
+    top: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grats{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: opx solid;
+    height: 700px;
+    width: 500px;
+
+    background-color: rgba(235, 232, 232, 0.946);
+    box-shadow: inset 0 0 5px black ;
+}
+
+.grats img{
+    width: 100px;
+    height: 100px;
+
+    mix-blend-mode: darken;
+}
+
+.grats a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    margin-top: 10px;
+    border: 1px solid;
+    border-radius: 15px;
+    color: rgb(0, 0, 0);
+    height: 30px;
+    width: 200px;
+
+    transition: all 0.3s ease-in-out;
+}
+
+.grats a:hover{
+    background-color: black;
+    color: white;
+}
